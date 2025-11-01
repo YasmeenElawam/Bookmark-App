@@ -1,0 +1,148 @@
+.root {
+  --text-color: #352e28;
+  /* --submit-color:#BB4120; */
+  --submit-color: #d1512d;
+  --visit-color: #9eb23b;
+  --delete-color: #eb1d36;
+  --body-color: #F7ECDE;
+  
+  /* VISITED #8A9E23 */
+  /*  DELETED #D30820 */
+}
+*::selection{
+  background-color: #FEC260;
+  color: #000;
+}
+/* Override bootstrap */
+/* .form-floating.mb-3 input.form-control{} */
+.btn-danger{
+  --bs-btn-bg: #eb1d36;
+}
+.btn-submit {
+  --bs-btn-color: #fff;
+  --bs-btn-bg: #d1512d;
+  --bs-btn-border-color: #d1512d;
+  --bs-btn-hover-color: #fff;
+  --bs-btn-hover-bg: #bb4120;
+  --bs-btn-hover-border-color: #bb4120;
+  --bs-btn-focus-shadow-rgb: 225, 83, 97;
+  --bs-btn-active-color: #fff;
+  --bs-btn-active-bg: #bb4120;
+  --bs-btn-active-border-color: #a03315;
+  --bs-btn-active-shadow: inset 0 3px 5px rgba(0, 0, 0, 0.125);
+  --bs-btn-disabled-color: #fff;
+  --bs-btn-disabled-bg: #d1512d;
+  --bs-btn-disabled-border-color: #d1512d;
+}
+.btn-success {
+  --bs-btn-color: #fff;
+  --bs-btn-bg: #9eb23b;
+  --bs-btn-border-color: #9eb23b;
+  --bs-btn-hover-color: #fff;
+  --bs-btn-hover-bg: #8A9E23;
+  --bs-btn-hover-border-color: #8A9E23;
+  --bs-btn-focus-shadow-rgb: 225, 83, 97;
+  --bs-btn-active-color: #fff;
+  --bs-btn-active-bg: #8A9E23;
+  --bs-btn-active-border-color: #8A9E23;
+  --bs-btn-active-shadow: inset 0 3px 5px rgba(0, 0, 0, 0.125);
+  --bs-btn-disabled-color: #fff;
+  --bs-btn-disabled-bg: #9eb23b;
+  --bs-btn-disabled-border-color: #9eb23b;
+}
+
+/* ======================= */
+.bg-creamy {
+  background-color: #F7ECDE;
+}
+.fs-16 {
+  font-size: 16px;
+}
+
+.bg-delete {
+  background-color: var(--delete-color);
+}
+.bg-submit {
+  background-color: var(--submit-color);
+}
+.bg-visit {
+  background-color: var(--visit-color);
+}
+.text-color {
+  color: var(--text-color);
+}
+.header {
+  font-family: "Pacifico", cursive;
+  font-size: 50px;
+}
+
+.fw-500 {
+  font-weight: 500;
+}
+.w-15 {
+  width: 15%;
+}
+.isolate{
+  isolation: isolate;
+}
+/* =========================main style======================== */
+.main {
+  .content {
+    h1.header{
+      width: fit-content;
+        &::before{
+          content: "";
+          background-color: #FEC260;
+          border: 5px #FEC260 solid;
+          position: absolute;
+          left:0;
+          right: 0;
+          bottom: 0px;
+          z-index: -1;
+          height: 30%;
+          transition: height 0.4s;
+        }
+      &:hover::before{
+        height: 60%;
+        
+    }
+    }
+    
+
+    form {
+      .data {
+        border-block: #000 2px dotted;
+
+        .title {
+          background: linear-gradient(45deg, #40A55B, #ddd23b);
+          background-clip: text;
+          color: transparent;
+          /* -webkit-background-clip: text;
+          -webkit-text-fill-color: transparent; */
+
+          i {
+            font-size: 30px;
+          }
+        }
+      }
+    }
+    .container {
+      table {
+        thead {
+          border-bottom: #504842 solid 1px;
+          th {
+            /* border: blue solid 2px; */
+            width: 25%;
+          }
+        }
+        tbody{
+          tr{
+            td{
+              width: 25%;
+            }
+          }
+        }
+      }
+    }
+  }
+}
